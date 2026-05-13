@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>90 Days Down | ZA Training</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        body { font-family: system-ui, -apple-system, sans-serif; }
+    </style>
+</head>
+<body class="bg-black text-white selection:bg-red-900 selection:text-white min-h-screen">
+
+    <!-- Top Navigation / Brand Logo -->
+    <div class="pt-10 flex justify-center px-6">
+        <img src="https://firebasestorage.googleapis.com/v0/b/accountability-566c2.firebasestorage.app/o/088529ce-52f4-4ef7-a65f-0923d5901386.png?alt=media" alt="ZA Training Logo" class="h-16 md:h-20 object-contain drop-shadow-sm" />
+    </div>
+
+    <!-- Minimalist Hero -->
+    <header class="pt-12 pb-16 px-6 text-center max-w-3xl mx-auto">
+        <div class="bg-white inline-flex items-center justify-center px-6 py-3 rounded-2xl mb-10">
+            <img src="https://firebasestorage.googleapis.com/v0/b/accountability-566c2.firebasestorage.app/o/088529ce-52f4-4ef7-a65f-0923d5901386.png?alt=media" alt="ZA Training" class="h-12 md:h-16 object-contain" />
+        </div>
+        <br />
+        <div class="inline-flex items-center justify-center w-16 h-16 bg-red-600 text-white rounded-2xl mb-8 shadow-lg shadow-red-900/30">
+            <i data-lucide="trophy" class="w-8 h-8"></i>
+        </div>
+        <h1 class="text-5xl md:text-6xl font-extrabold tracking-tight mb-6 text-white">
+            90 Days Down<span id="name-1">.</span>
+        </h1>
+        <p class="text-xl text-white font-medium tracking-wide">
+            The foundation is built. The momentum is yours.
+        </p>
+    </header>
+
+    <!-- The "Unordinary" Manifesto Section -->
+    <section class="max-w-4xl mx-auto px-6 py-4 mb-8">
+        <div class="bg-neutral-900 text-white rounded-[2rem] p-8 md:p-12 text-center relative overflow-hidden shadow-2xl border border-neutral-800">
+            <div class="absolute top-0 left-1/2 -translate-x-1/2 w-full h-full opacity-30 pointer-events-none">
+                <div class="absolute top-[-50%] left-[-10%] w-64 h-64 bg-red-600 rounded-full blur-[100px]"></div>
+                <div class="absolute bottom-[-50%] right-[-10%] w-64 h-64 bg-red-900 rounded-full blur-[100px]"></div>
+            </div>
+            <div class="relative z-10 max-w-2xl mx-auto">
+                <i data-lucide="star" class="w-8 h-8 text-red-500 mx-auto mb-6 fill-red-900/50"></i>
+                <h2 class="text-2xl md:text-3xl font-bold mb-6 leading-tight text-white">
+                    Most people settle for "ordinary."
+                </h2>
+                <p class="text-lg md:text-xl text-white leading-relaxed font-light">
+                    They spend years putting everyone else first, letting their own health slide to the bottom of the list, and never giving themselves the chance to meet the absolute best version of themselves.
+                </p>
+                <div class="mt-8 pt-8 border-t border-neutral-800">
+                    <p class="font-semibold text-red-500 tracking-widest uppercase text-sm">
+                        But you didn't. You chose yourself<span id="name-2">.</span>
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Animated Roadmap Section -->
+    <section class="max-w-3xl mx-auto px-6 py-8">
+        <div class="bg-neutral-900 rounded-[2rem] p-8 md:p-12 shadow-sm border border-neutral-800 relative overflow-hidden">
+            <div class="text-center mb-12">
+                <h2 class="text-2xl md:text-3xl font-bold tracking-tight mb-4 text-white">
+                    The True Scale of Your Win
+                </h2>
+                <p class="text-white">Understanding the trajectory of your transformation.</p>
+            </div>
+
+            <div class="relative max-w-xl mx-auto">
+                <!-- Animated Connecting Line -->
+                <div class="absolute left-[27px] top-4 bottom-8 w-1 bg-neutral-800 rounded-full">
+                    <div id="roadmap-line" class="w-full bg-red-600 rounded-full transition-all duration-1000 ease-in-out shadow-[0_0_10px_rgba(220,38,38,0.8)] h-0"></div>
+                </div>
+
+                <!-- Step 1 -->
+                <div id="step-1" class="relative pl-20 pb-12 transition-all duration-700 opacity-0 translate-y-4">
+                    <div id="icon-1" class="absolute left-0 top-0 w-14 h-14 rounded-full flex items-center justify-center border-4 border-black transition-colors duration-500 bg-neutral-900 text-neutral-500">
+                        <i data-lucide="history" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2 text-white">The Build-Up</h3>
+                    <p class="text-white leading-relaxed text-sm md:text-base">
+                        It took months, maybe years, to unknowingly build the old habits, routines, and baseline you started with. That momentum was pulling you backward for a long time.
+                    </p>
+                </div>
+
+                <!-- Step 2 -->
+                <div id="step-2" class="relative pl-20 pb-12 transition-all duration-700 opacity-0 translate-y-4">
+                    <div id="icon-2" class="absolute left-0 top-0 w-14 h-14 rounded-full flex items-center justify-center border-4 border-black transition-colors duration-500 bg-neutral-900 text-neutral-500">
+                        <i data-lucide="zap" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2 text-white">The Catalyst (You Are Here)</h3>
+                    <p class="text-white leading-relaxed text-sm md:text-base">
+                        In just 90 days, you applied the brakes and entirely reversed that direction. You disrupted the pattern and built a brand new engine.
+                    </p>
+                </div>
+
+                <!-- Step 3 -->
+                <div id="step-3" class="relative pl-20 transition-all duration-700 opacity-0 translate-y-4">
+                    <div id="icon-3" class="absolute left-0 top-0 w-14 h-14 rounded-full flex items-center justify-center border-4 border-black transition-colors duration-500 bg-neutral-900 text-neutral-500">
+                        <i data-lucide="trending-up" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2 text-white">The New Trajectory</h3>
+                    <p class="text-white leading-relaxed text-sm md:text-base">
+                        Now, it's about compounding interest. Turning a 90-day pivot into a permanent, effortless lifestyle where the results just keep stacking up.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Where do you go from here? -->
+    <section class="max-w-4xl mx-auto px-6 py-16">
+        <div class="text-center mb-12">
+            <h2 class="text-3xl md:text-4xl font-bold tracking-tight mb-6 text-white">
+                So you've achieved great success.<br />
+                <span class="text-red-500">Where do you go from here?</span>
+            </h2>
+            <p class="text-lg text-white leading-relaxed max-w-2xl mx-auto">
+                The first 90 days was about building the engine. Now, it's about driving the car. 
+                Top performers don't just "kickstart" and walk away—they maintain a high-performance environment to ensure they never slide back into old patterns.
+            </p>
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-8 mt-12">
+            <div class="flex flex-col items-center text-center p-6 bg-neutral-900/50 rounded-3xl border border-neutral-800/50">
+                <i data-lucide="shield-check" class="w-10 h-10 text-red-500 mb-4"></i>
+                <h3 class="font-semibold text-lg mb-2 text-white">Protect Your Progress</h3>
+                <p class="text-sm text-white">Prevent the "yo-yo" effect by keeping the accountability that got you here.</p>
+            </div>
+            <div class="flex flex-col items-center text-center p-6 bg-neutral-900/50 rounded-3xl border border-neutral-800/50">
+                <i data-lucide="target" class="w-10 h-10 text-red-500 mb-4"></i>
+                <h3 class="font-semibold text-lg mb-2 text-white">Elevate The Baseline</h3>
+                <p class="text-sm text-white">What used to be your absolute maximum is now just your normal everyday standard.</p>
+            </div>
+            <div class="flex flex-col items-center text-center p-6 bg-neutral-900/50 rounded-3xl border border-neutral-800/50">
+                <i data-lucide="sparkles" class="w-10 h-10 text-red-500 mb-4"></i>
+                <h3 class="font-semibold text-lg mb-2 text-white">Mental Clarity</h3>
+                <p class="text-sm text-white">A consistent safe space to offload mental clutter and strategize your next move.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- What it means to keep us in your corner -->
+    <section class="max-w-4xl mx-auto px-6 pb-16">
+        <div class="bg-red-900/10 border border-red-900/30 rounded-[2rem] p-8 md:p-12 text-center shadow-sm relative">
+            <h3 class="text-2xl md:text-3xl font-bold mb-6 text-white">
+                What does it actually mean to keep us in your corner?
+            </h3>
+            <p class="text-lg md:text-xl text-white leading-relaxed max-w-3xl mx-auto">
+                It means you have an expert team guiding you <span class="font-bold text-red-500">every single day</span>. 
+                We'll keep you on the right path, support your daily decisions, and shield you from all the confusing fitness nonsense online. 
+                We're here to bulletproof your mindset and make sure you continue evolving into the absolute best version of yourself.
+            </p>
+        </div>
+    </section>
+
+    <!-- Pricing Transition -->
+    <section class="max-w-3xl mx-auto px-6 py-16">
+        <div class="text-center mb-10">
+            <div class="bg-white inline-block px-4 py-2 rounded-2xl mb-6">
+                <img src="https://firebasestorage.googleapis.com/v0/b/accountability-566c2.firebasestorage.app/o/088529ce-52f4-4ef7-a65f-0923d5901386.png?alt=media" alt="ZA Training" class="h-10 md:h-12 object-contain" />
+            </div>
+            <h2 class="text-4xl md:text-5xl font-extrabold tracking-tight text-white">
+                Your membership with ZA Training
+            </h2>
+        </div>
+
+        <div class="bg-neutral-900 rounded-[2rem] p-8 md:p-12 shadow-2xl border border-neutral-800">
+            <div class="text-center mb-10">
+                <h2 class="text-2xl font-bold mb-2 text-white">The Loyalty Rate</h2>
+                <p class="text-white">Because you put in the work, your rate changes today.</p>
+            </div>
+
+            <div class="flex flex-col md:flex-row items-center justify-center gap-8 md:gap-16 mb-16">
+                <div class="text-center opacity-50">
+                    <p class="text-3xl font-medium line-through text-white">£567</p>
+                    <p class="text-sm font-medium mt-1 uppercase tracking-widest text-white">Kickstart</p>
+                </div>
+                
+                <i data-lucide="arrow-right" class="w-6 h-6 text-red-600 hidden md:block"></i>
+                
+                <div class="text-center">
+                    <p class="text-6xl font-black text-white tracking-tighter drop-shadow-[0_0_15px_rgba(255,255,255,0.2)]">£91</p>
+                    <p class="text-sm font-bold mt-2 uppercase tracking-widest text-red-500">Per Month</p>
+                </div>
+            </div>
+
+            <hr class="border-neutral-800 mb-12" />
+
+            <!-- Comparison Tool -->
+            <div>
+                <h3 class="text-center font-semibold text-white mb-8">
+                    How does £91/month compare to everyday spending?
+                </h3>
+                
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mb-8">
+                    <!-- Coffee -->
+                    <button onclick="selectComparison('coffee', this)" class="comparison-btn flex flex-col p-5 rounded-2xl border text-left transition-all duration-200 group border-neutral-800 bg-neutral-950 text-white hover:border-neutral-700 hover:scale-[1.02]">
+                        <div class="icon-container mb-4 transition-colors text-white group-hover:text-red-400">
+                            <i data-lucide="coffee" class="w-5 h-5"></i>
+                        </div>
+                        <p class="font-semibold mb-1 text-white">Daily Coffee Habit</p>
+                        <p class="text-sm opacity-80">£120/mo</p>
+                    </button>
+                    <!-- Takeaway -->
+                    <button onclick="selectComparison('takeout', this)" class="comparison-btn flex flex-col p-5 rounded-2xl border text-left transition-all duration-200 group border-neutral-800 bg-neutral-950 text-white hover:border-neutral-700 hover:scale-[1.02]">
+                        <div class="icon-container mb-4 transition-colors text-white group-hover:text-red-400">
+                            <i data-lucide="pizza" class="w-5 h-5"></i>
+                        </div>
+                        <p class="font-semibold mb-1 text-white">Weekend Takeaways</p>
+                        <p class="text-sm opacity-80">£100/mo</p>
+                    </button>
+                    <!-- Subs -->
+                    <button onclick="selectComparison('subscriptions', this)" class="comparison-btn flex flex-col p-5 rounded-2xl border text-left transition-all duration-200 group border-neutral-800 bg-neutral-950 text-white hover:border-neutral-700 hover:scale-[1.02]">
+                        <div class="icon-container mb-4 transition-colors text-white group-hover:text-red-400">
+                            <i data-lucide="monitor-play" class="w-5 h-5"></i>
+                        </div>
+                        <p class="font-semibold mb-1 text-white">Forgotten Subs</p>
+                        <p class="text-sm opacity-80">£50 - £100/mo</p>
+                    </button>
+                    <!-- Prime -->
+                    <button onclick="selectComparison('prime', this)" class="comparison-btn flex flex-col p-5 rounded-2xl border text-left transition-all duration-200 group border-neutral-800 bg-neutral-950 text-white hover:border-neutral-700 hover:scale-[1.02]">
+                        <div class="icon-container mb-4 transition-colors text-white group-hover:text-red-400">
+                            <i data-lucide="package" class="w-5 h-5"></i>
+                        </div>
+                        <p class="font-semibold mb-1 text-white">Amazon Prime</p>
+                        <p class="text-sm opacity-80">£8.99/mo</p>
+                    </button>
+                    <!-- Netflix -->
+                    <button onclick="selectComparison('netflix', this)" class="comparison-btn flex flex-col p-5 rounded-2xl border text-left transition-all duration-200 group border-neutral-800 bg-neutral-950 text-white hover:border-neutral-700 hover:scale-[1.02]">
+                        <div class="icon-container mb-4 transition-colors text-white group-hover:text-red-400">
+                            <i data-lucide="film" class="w-5 h-5"></i>
+                        </div>
+                        <p class="font-semibold mb-1 text-white">Netflix</p>
+                        <p class="text-sm opacity-80">£10.99/mo</p>
+                    </button>
+                    <!-- Uber -->
+                    <button onclick="selectComparison('uberone', this)" class="comparison-btn flex flex-col p-5 rounded-2xl border text-left transition-all duration-200 group border-neutral-800 bg-neutral-950 text-white hover:border-neutral-700 hover:scale-[1.02]">
+                        <div class="icon-container mb-4 transition-colors text-white group-hover:text-red-400">
+                            <i data-lucide="car" class="w-5 h-5"></i>
+                        </div>
+                        <p class="font-semibold mb-1 text-white">Uber One</p>
+                        <p class="text-sm opacity-80">£5.99/mo</p>
+                    </button>
+                </div>
+
+                <!-- Dynamic Comparison Result -->
+                <div id="comparison-result" class="transition-all duration-300 overflow-hidden max-h-0 opacity-0 mt-0">
+                    <div class="bg-black p-6 rounded-2xl border border-neutral-800 text-center shadow-inner">
+                        <p id="comparison-text" class="text-white md:text-lg leading-relaxed"></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- WhatsApp CTA -->
+    <section class="pb-24 pt-8 px-6 max-w-2xl mx-auto">
+        <div class="bg-neutral-900 text-white rounded-[2rem] p-8 md:p-10 text-center shadow-2xl relative overflow-hidden border border-neutral-800">
+            <div class="absolute top-0 right-0 w-32 h-32 bg-red-600/20 rounded-full blur-[80px]"></div>
+            <div class="absolute bottom-0 left-0 w-32 h-32 bg-neutral-700/50 rounded-full blur-[80px]"></div>
+
+            <div class="relative z-10">
+                <i data-lucide="message-circle" class="w-12 h-12 text-red-500 mx-auto mb-6"></i>
+                
+                <h2 class="text-3xl md:text-4xl font-bold mb-4 tracking-tight text-white">
+                    Want to keep us in your corner<span id="name-3">?</span>
+                </h2>
+                
+                <p class="text-white mb-8 text-lg leading-relaxed max-w-lg mx-auto">
+                    If you're ready to protect your progress and keep pushing your baseline higher, just drop us a WhatsApp right now. We'll personally lock in this £91 loyalty rate for you.
+                </p>
+
+                <div class="w-full sm:w-auto inline-flex items-center justify-center px-8 py-4 text-lg font-bold text-white bg-red-600 rounded-full shadow-[0_0_20px_rgba(220,38,38,0.4)] border border-red-500">
+                    <i data-lucide="message-circle" class="w-5 h-5 mr-2 text-white"></i>
+                    Drop us a WhatsApp
+                </div>
+
+                <p class="mt-8 text-white text-sm font-medium uppercase tracking-widest">
+                    No new contract. Cancel anytime.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer Logo -->
+    <div class="pb-12 text-center flex justify-center opacity-40 hover:opacity-100 transition-opacity duration-300">
+        <div class="bg-white px-4 py-2 rounded-xl">
+            <img src="https://firebasestorage.googleapis.com/v0/b/accountability-566c2.firebasestorage.app/o/088529ce-52f4-4ef7-a65f-0923d5901386.png?alt=media" alt="ZA Training" class="h-6 object-contain grayscale hover:grayscale-0 transition-all duration-300" />
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script>
+        // Initialize Icons
+        lucide.createIcons();
+
+        // Check for URL Name Parameter
+        const urlParams = new URLSearchParams(window.location.search);
+        let clientName = urlParams.get('name');
+        if(clientName) {
+            clientName = clientName.charAt(0).toUpperCase() + clientName.slice(1);
+            document.getElementById('name-1').innerText = `, ${clientName}.`;
+            document.getElementById('name-2').innerText = `, ${clientName}.`;
+            document.getElementById('name-3').innerText = `, ${clientName}?`;
+        }
+
+        // Run Roadmap Animation
+        setTimeout(() => {
+            document.getElementById('roadmap-line').style.height = '15%';
+            document.getElementById('step-1').classList.remove('opacity-0', 'translate-y-4');
+            document.getElementById('step-1').classList.add('opacity-100', 'translate-y-0');
+            const icon1 = document.getElementById('icon-1');
+            icon1.classList.remove('bg-neutral-900', 'text-neutral-500');
+            icon1.classList.add('bg-neutral-800', 'text-white');
+        }, 800);
+
+        setTimeout(() => {
+            document.getElementById('roadmap-line').style.height = '50%';
+            document.getElementById('step-2').classList.remove('opacity-0', 'translate-y-4');
+            document.getElementById('step-2').classList.add('opacity-100', 'translate-y-0');
+            const icon2 = document.getElementById('icon-2');
+            icon2.classList.remove('bg-neutral-900', 'text-neutral-500');
+            icon2.classList.add('bg-red-600', 'text-white', 'shadow-[0_0_15px_rgba(220,38,38,0.5)]');
+        }, 2000);
+
+        setTimeout(() => {
+            document.getElementById('roadmap-line').style.height = '100%';
+            document.getElementById('step-3').classList.remove('opacity-0', 'translate-y-4');
+            document.getElementById('step-3').classList.add('opacity-100', 'translate-y-0');
+            const icon3 = document.getElementById('icon-3');
+            icon3.classList.remove('bg-neutral-900', 'text-neutral-500');
+            icon3.classList.add('bg-red-600', 'text-white', 'shadow-[0_0_15px_rgba(220,38,38,0.5)]');
+        }, 3200);
+
+        // Comparison Tool Logic
+        const resultsText = {
+            coffee: "That £120 on morning lattes gives you a 30-minute caffeine spike. For £91, you get lasting energy, an optimized routine, and a coach ensuring you don't crash by 2 PM.",
+            takeout: "£100 on weekend takeaways usually leaves you feeling sluggish and guilty the next day. Reallocate that to keep your nutrition dialed in and your weekends feeling powerful.",
+            subscriptions: "You're likely bleeding £50-£100 a month on apps and memberships you never use. Put £91 into something that actually holds you accountable and forces you to see real results.",
+            prime: "It's easy to justify small fees for convenience, but stacking these up creates a leaky bucket. Reinvesting in your health provides an ROI that next-day delivery never could.",
+            netflix: "Endless scrolling costs more in lost time and energy than the subscription fee itself. Trade the screen time for real-world progress and keep your momentum alive for £91/mo.",
+            uberone: "Paying a monthly fee just to make ordering junk food slightly cheaper is a trap that keeps you stuck. Redirect your investments into a £91/mo coaching habit that actually moves the needle forward."
+        };
+
+        function selectComparison(id, btnElement) {
+            // Reset all buttons
+            document.querySelectorAll('.comparison-btn').forEach(btn => {
+                btn.className = "comparison-btn flex flex-col p-5 rounded-2xl border text-left transition-all duration-200 group border-neutral-800 bg-neutral-950 text-white hover:border-neutral-700 hover:scale-[1.02]";
+                btn.querySelector('.icon-container').className = "icon-container mb-4 transition-colors text-white group-hover:text-red-400";
+            });
+
+            // Highlight selected button
+            btnElement.className = "comparison-btn flex flex-col p-5 rounded-2xl border text-left transition-all duration-200 group border-red-600 bg-red-600/10 text-white shadow-[0_0_15px_rgba(220,38,38,0.15)] scale-[1.02]";
+            btnElement.querySelector('.icon-container').className = "icon-container mb-4 transition-colors text-red-500";
+
+            // Show text
+            document.getElementById('comparison-text').innerText = resultsText[id];
+            const resultBox = document.getElementById('comparison-result');
+            resultBox.classList.remove('max-h-0', 'opacity-0', 'mt-0');
+            resultBox.classList.add('max-h-48', 'opacity-100', 'mt-8');
+        }
+    </script>
+</body>
+</html>
